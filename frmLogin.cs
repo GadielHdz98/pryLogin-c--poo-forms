@@ -1,8 +1,8 @@
 namespace pryLogin_c__poo_forms
 {
-    public partial class fmrLogin : Form
+    public partial class frmLogin : Form
     {
-        public fmrLogin()
+        public frmLogin()
         {
             InitializeComponent();
         }
