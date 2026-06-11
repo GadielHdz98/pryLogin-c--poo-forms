@@ -21,5 +21,15 @@ namespace pryLogin_c__poo_forms
         {
             Application.Exit();
         }
+        private void pcbGeneral_MouseDown(object miPictureSeleccionado, MouseEventArgs e)
+        {
+            PictureBox pcb = (PictureBox)miPictureSeleccionado;
+            pcb.Location = new Point(pcb.Location.X + 3, pcb.Location.Y + 3);
+        }
+        private void pcbGeneral_MouseUp(object miPictureSeleccionado, MouseEventArgs e)
+        {
+            PictureBox pcb = (PictureBox)miPictureSeleccionado;
+            pcb.Location = new Point(pcb.Location.X - 3, pcb.Location.Y - 3);
+        }
     }
 }
