@@ -66,6 +66,8 @@
             pcbAlumnos.SizeMode = PictureBoxSizeMode.StretchImage;
             pcbAlumnos.TabIndex = 1;
             pcbAlumnos.TabStop = false;
+            pcbAlumnos.MouseDown += pcbGeneral_MouseDown;
+            pcbAlumnos.MouseUp += pcbGeneral_MouseUp;
             // 
             // pcbCarrera
             // 
@@ -77,6 +79,8 @@
             pcbCarrera.SizeMode = PictureBoxSizeMode.StretchImage;
             pcbCarrera.TabIndex = 2;
             pcbCarrera.TabStop = false;
+            pcbCarrera.MouseDown += pcbGeneral_MouseDown;
+            pcbCarrera.MouseUp += pcbGeneral_MouseUp;
             // 
             // pcbDocentes
             // 
@@ -88,6 +92,8 @@
             pcbDocentes.SizeMode = PictureBoxSizeMode.StretchImage;
             pcbDocentes.TabIndex = 3;
             pcbDocentes.TabStop = false;
+            pcbDocentes.MouseDown += pcbGeneral_MouseDown;
+            pcbDocentes.MouseUp += pcbGeneral_MouseUp;
             // 
             // pcbUsuarios
             // 
@@ -99,6 +105,8 @@
             pcbUsuarios.SizeMode = PictureBoxSizeMode.StretchImage;
             pcbUsuarios.TabIndex = 4;
             pcbUsuarios.TabStop = false;
+            pcbUsuarios.MouseDown += pcbGeneral_MouseDown;
+            pcbUsuarios.MouseUp += pcbGeneral_MouseUp;
             // 
             // pcbTitulo
             // 
@@ -131,12 +139,14 @@
             pcbSalir.TabIndex = 7;
             pcbSalir.TabStop = false;
             pcbSalir.Click += pcbSalir_Click;
+            pcbSalir.MouseDown += pcbGeneral_MouseDown;
+            pcbSalir.MouseUp += pcbGeneral_MouseUp;
             // 
             // frmPrincipal
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(68, 84, 102);
+            BackColor = Color.FromArgb(56, 87, 35);
             ClientSize = new Size(1920, 1009);
             Controls.Add(pcbSalir);
             Controls.Add(pnlContenedor);
