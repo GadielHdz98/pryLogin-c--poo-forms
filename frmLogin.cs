@@ -5,6 +5,6 @@ namespace pryLogin_c__poo_forms
         public frmLogin()
         {
             InitializeComponent();
-        }
+        }      
     }
 }
